@@ -1,6 +1,5 @@
 > ## Sometimes I break things...On Purpose. 
-> ## None of them are here: [Portfolio](https://engnewtonkamau.netlify.app/)
-> ## Any _Demo is A Demo of the Actuall project and Not the Actual Code of the Projects
+> ## Any XXX_Demo is A Demo of the Actuall project and Not the Actual Project.
 ![Rust](https://img.shields.io/badge/Rust-0D0D0D?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-2A5D9F?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-1B3F73?style=for-the-badge&logo=c%2B%2B&logoColor=white)
